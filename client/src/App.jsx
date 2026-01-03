@@ -6,8 +6,8 @@ function App() {
   const [todos, setTodos] = useState([]);
   const [task, setTask] = useState('');
 
-  const API_URL = 'https://todo-backend.onrender.com/api/todos';
-
+  // Change this line:
+const API_URL = 'https://todo-mern-31pi.onrender.com/api/todos';
   // Fetch all tasks on load
   useEffect(() => {
     fetchTasks();
